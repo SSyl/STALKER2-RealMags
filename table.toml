@@ -14,7 +14,6 @@ GunZubr_MagDefault = 53         # Bizon 9x19 (50)
 Gun_RatKiller_MagDefault = 48   # Bizon "Rat Killer" 9x18: three 16-round boxes, like the real 64 is four (50)
 GunSpitfire_MagDefault = 45     # AKS-74U "Spitfire" (40)
 GunFora230_MagIncreased = 50    # Fort-230: box tower + drum model, like 50-round Glock/Uzi drums (40)
-GunGrim_MagLarge = 64         # Grom S-14/S-15 drum: no 9x39 drum exists; 64 lets the S-15's +50% give 96, the RPK-16 drum (45)
 GunGP37_MagLarge = 100          # G36 (90)
 GunPKP_MagDefault = 100         # PKM (150)
 GunPKP_MagIncreased = 200       # (250)
@@ -26,7 +25,7 @@ GunTank_MagLarge = 250          # PKM "Glutton" (500)
 # PreinstalledUpgrades slot (default 0).
 [hidden]
 Gun_Krivenko_HG = { percent = 25, id = 9101 }   # Gambit 9mm: 12/17 -> 15/21
-Gun_S15_AR = { percent = 50, id = 9103, index = 2 }  # Grom S-15 5.45, shares the 9x39 S-14's mags: 20/30/64 -> 30/45/96
+Gun_S15_AR = { percent = 50, id = 9103, index = 2 }  # Grom S-15 5.45, shares the 9x39 S-14's mags: 20/30/45 -> 30/45/67-68
 
 # SIDs defined only in DLC1's tables. Their patches go under cfg/DLCGameData/DLC1/.
 [DLC1.magazines]
