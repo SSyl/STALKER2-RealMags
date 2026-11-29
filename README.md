@@ -34,7 +34,7 @@ one in the chamber. Every value below was checked in game on 2026-11-03.
 
 | Gun | Vanilla | Real Mags | Why |
 |---|---|---|---|
-| Grom S-15 (OTs-14-2A Groza, 5.45x39) | 20 | 30 | The S-15's own magazine is a full-size AK-74 magazine, which holds 30. The 5.45 Groza prototype took standard AK-74 magazines. Its high-capacity and drum magazines are shared with the 9x39 Grom S-14 and stay vanilla. |
+| Grom S-15 (OTs-14-2A Groza, 5.45x39) | 20 / 30 / drum 45 | 30 / 45 / drum 67 or 68 | The 5.45 Groza prototype took AK-74 magazines. The S-15 shares its magazines with the 9x39 Grom S-14, so a hidden +50% upgrade scales them, the same way the AKM-9B's are scaled the other way. The standard magazine becomes a 30-round AK-74 magazine and the ribbed high-capacity one a 45-round RPK-74 magazine. No real 5.45 drum is that size (the RPK-16 drum holds 95), so the drum is the closest match without new models. |
 | GP37 (HK G36), drum | 90 | 100 | The Beta C-Mag twin drum holds 100. |
 | AKM-9B (AK-9), Cost of Hope | 30 / 45 / paired 30 | 20 / 30 / paired 20 | The real AK-9 magazine holds 20. The AKM-9B shares the AKM-74S's magazines, but a 9x39 round is much fatter than a 5.45, since it uses the wider 7.62x39 case. The standard magazine's model is about the size of a real 20-round AK-9 magazine, and the extended (the AKM-74S's 45-round magazine) is about the size of the 30-round 9x39 magazine used by the SR-3M, AS Val and VSS. A hidden -33% upgrade gives 20 / 30 / paired 20, the closest match possible without new models. The AKM-74S keeps 30 / 45 / 30. |
 | RPM-74 (PKM) | 150 / 250 / 350 | 100 / 200 / 250 | PKM ammunition boxes hold 100, 200 and 250. |

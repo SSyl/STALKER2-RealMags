@@ -110,13 +110,15 @@ def item_patches(section: dict, prefix: str, effects: list[str], upgrades: list[
     for weapon, row in section.get('hidden', {}).items():
         percent = whole(f'{prefix}hidden.{weapon}.percent', row.get('percent'))
         upgrade_id = whole(f'{prefix}hidden.{weapon}.id', row.get('id'))
+        # The first free PreinstalledUpgrades slot; a weapon that ships with preinstalled upgrades needs it.
+        slot = whole(f'{prefix}hidden.{weapon}.index', row.get('index', 0))
         # DLC1 ships no UpgradePrototypes or effects of its own for these, so the new structs always go in
         # the base tables, and only the weapon patch goes under the DLC root.
         effects += effect(effect_sid(weapon), percent)
         upgrades += hidden_upgrade(upgrade_sid(weapon), upgrade_id, effect_sid(weapon))
         items += [f'{weapon} : struct.begin {{bpatch}}',
                   '   PreinstalledUpgrades : struct.begin {bpatch}',
-                  f'      [0] = {upgrade_sid(weapon)}',
+                  f'      [{slot}] = {upgrade_sid(weapon)}',
                   '   struct.end',
                   'struct.end']
     return items
