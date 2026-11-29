@@ -24,6 +24,7 @@ one in the chamber. Every value below was checked in game on 2026-11-03.
 |---|---|---|---|
 | Integral-A (KRISS Vector), Riemann, 9mm | 20 / 30 | 17 / 40 | The standard magazine is a Glock 17 (17). The extended model is a Glock 17 with a KRISS MagEx2 sleeve (40). |
 | Integral-A, Riemann, after the .45 conversion | 20 / 30 | 13 / 30 | A Glock 21 holds 13, and the MagEx2 for .45 gives 30. The conversion upgrade carries a -25% capacity effect. |
+| Viper-5 (HK MP5), Viper "Monolith", Shah's Mate | 30 / 40 | 30 / 50 | The extended magazine's model is a single drum, like the 50-round MP5 drums (Magpul PMAG D-50 MP, ProMag, F5 MFG). |
 | Zubr-19 (PP-19 Bizon, 9x19) | 50 / 64 | 53 / 64 | The 9x19 Bizon magazine holds 53. The extended magazine has "64" written on it in marker. |
 | Rat Killer (PP-19 Bizon, 9x18) | 50 / 64 | 48 / 64 | The real 9x18 Bizon magazine holds 64, sized for four 16-round ammo boxes. The extended magazine has "64" written on it in marker, so it stays 64. Setting the standard to 64 as well would make the extended magazine pointless, so the standard drops by one box of 16, to 48. |
 | Spitfire (AKS-74U) | 40 | 45 | The closest real magazine is the RPK-74's 45. |
@@ -33,6 +34,7 @@ one in the chamber. Every value below was checked in game on 2026-11-03.
 
 | Gun | Vanilla | Real Mags | Why |
 |---|---|---|---|
+| Grom S-15 (OTs-14-2A Groza, 5.45x39) | 20 | 30 | The S-15's own magazine is a full-size AK-74 magazine, which holds 30. The 5.45 Groza prototype took standard AK-74 magazines. Its high-capacity and drum magazines are shared with the 9x39 Grom S-14 and stay vanilla. |
 | GP37 (HK G36), drum | 90 | 100 | The Beta C-Mag twin drum holds 100. |
 | AKM-9B (AK-9), Cost of Hope | 30 / 45 / paired 30 | 20 / 30 / paired 20 | The real AK-9 magazine holds 20. The AKM-9B shares the AKM-74S's magazines, but a 9x39 round is much fatter than a 5.45, since it uses the wider 7.62x39 case. The standard magazine's model is about the size of a real 20-round AK-9 magazine, and the extended (the AKM-74S's 45-round magazine) is about the size of the 30-round 9x39 magazine used by the SR-3M, AS Val and VSS. A hidden -33% upgrade gives 20 / 30 / paired 20, the closest match possible without new models. The AKM-74S keeps 30 / 45 / 30. |
 | RPM-74 (PKM) | 150 / 250 / 350 | 100 / 200 / 250 | PKM ammunition boxes hold 100, 200 and 250. |
