@@ -101,12 +101,28 @@ def whole(name: str, value) -> int:
 
 def item_patches(section: dict, prefix: str, effects: list[str], upgrades: list[str]) -> list[str]:
     items = [HEADER]
-    for sid, max_ammo in section.get('magazines', {}).items():
+    for sid, row in section.get('magazines', {}).items():
+        name = f'{prefix}magazines.{sid}'
+        if not isinstance(row, dict):
+            row = {'max': row}
+            name_max = name
+        else:
+            name_max = f'{name}.max'
         items += [f'{sid} : struct.begin {{bpatch}}',
                   '   Magazine : struct.begin {bpatch}',
-                  f'      MaxAmmo = {whole(f"{prefix}magazines.{sid}", max_ammo)}',
-                  '   struct.end',
-                  'struct.end']
+                  f'      MaxAmmo = {whole(name_max, row.get("max"))}',
+                  '   struct.end']
+        if 'percent' in row:
+            # The magazine's own capacity effect adds to the gun's (verified in game on 2026-11-29). The inherited
+            # effects in `keep` are written out ahead of it so a partial patch can't drop them.
+            keep = row.get('keep', [])
+            if not isinstance(keep, list) or not all(isinstance(k, str) for k in keep):
+                raise SystemExit(f'table.toml: {name}.keep must be a list of effect SIDs')
+            effects += effect(effect_sid(sid), whole(f'{name}.percent', row['percent']))
+            items += ['   EffectPrototypeSIDs : struct.begin {bpatch}',
+                      *(f'      [{i}] = {e}' for i, e in enumerate([*keep, effect_sid(sid)])),
+                      '   struct.end']
+        items += ['struct.end']
     for weapon, row in section.get('hidden', {}).items():
         percent = whole(f'{prefix}hidden.{weapon}.percent', row.get('percent'))
         upgrade_id = whole(f'{prefix}hidden.{weapon}.id', row.get('id'))
