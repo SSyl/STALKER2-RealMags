@@ -1,6 +1,8 @@
 # Run tools/generate.py after editing.
 
-# Magazine SID = MaxAmmo.
+# Magazine SID = MaxAmmo, or { max, percent, keep } for a magazine that also carries a capacity effect of its own.
+# That effect applies whenever the magazine is attached and adds to the gun's own capacity effects. `keep` lists the
+# effects the magazine inherits (its template's), written out ahead of the new one.
 [magazines]
 GunUDP_MagDefault = 12          # USP Tactical, Deadeye, Gambit (15)
 GunUDP_MagIncreased = 17        # (20)
@@ -8,10 +10,13 @@ GunAPB_MagDefault = 20          # APB, Encourage (18)
 GunPM_MagIncreased = 10         # PM and its uniques (12)
 GunIntegral_MagDefault = 17     # Vector, Riemann (20)
 GunIntegral_MagIncreased = 40   # KRISS MagEx2 on a G17, matches the sleeve model (30)
+GunViper_MagIncreased = { max = 59, percent = -15, keep = ["AimingTimeNeg15Effect", "AimingMovementNeg10Effect"] }   # MP5 single drum, like the Magpul PMAG D-50 MP: 59 -15% = 50 in 9mm, and with the .45 swap's -17% 40 (40)
+Gun_Shakh_MagIncreased = { max = 59, percent = -15, keep = ["AimingTimeNeg15Effect", "AimingMovementNeg10Effect"] }  # Shah's Mate, same drum; refkeys the Viper's but needs its own patch (40)
 GunZubr_MagDefault = 53         # Bizon 9x19 (50)
 Gun_RatKiller_MagDefault = 48   # Bizon "Rat Killer" 9x18: three 16-round boxes, like the real 64 is four (50)
 GunSpitfire_MagDefault = 45     # AKS-74U "Spitfire" (40)
 GunFora230_MagIncreased = 50    # Fort-230: box tower + drum model, like 50-round Glock/Uzi drums (40)
+GunGrim_MagLarge = 50           # Grom S-14/S-15 drum, the size of a 50-round aftermarket 7.62x39 drum; the S-15's +50% gives 75 (45)
 GunGP37_MagLarge = 100          # G36 (90)
 GunPKP_MagDefault = 100         # PKM (150)
 GunPKP_MagIncreased = 200       # (250)
@@ -20,9 +25,11 @@ GunTank_MagLarge = 250          # PKM "Glutton" (500)
 GunPKP_Korshunov_MagLarge = 350 # PKM "Beast" 5.45, a caliber the PKM never had, so vanilla (350). It inherits GunPKP_MagLarge, and that patch didn't reach it in game (2026-11-16).
 
 # Weapon SID = capacity change in percent, applied by a hidden preinstalled upgrade.
-# Each needs a unique upgrade ID above vanilla's highest (568 in game 2.1).
+# Each needs a unique upgrade ID above vanilla's highest (568 in game 2.1). `index` is the first free
+# PreinstalledUpgrades slot (default 0).
 [hidden]
 Gun_Krivenko_HG = { percent = 25, id = 9101 }   # Gambit 9mm: 12/17 -> 15/21
+Gun_S15_AR = { percent = 50, id = 9103, index = 2 }  # Grom S-15 5.45, shares the 9x39 S-14's mags: 20/30/50 -> 30/45/75
 
 # SIDs defined only in DLC1's tables. Their patches go under cfg/DLCGameData/DLC1/.
 [DLC1.magazines]
@@ -35,3 +42,4 @@ GunAK9_ST = { percent = -33, id = 9102 }        # AK-9 9x39: 30/45/30 -> 20/30/2
 # (the first free index in vanilla).
 [upgrades]
 GunIntegral_Upgrade_Body_3 = { percent = -25, index = 5 }   # Vector/Riemann .45 swap: 17/40 -> 13/30 (MagEx2 .45)
+GunViper_Upgrade_Body_3_1 = { percent = -17, index = 5 }    # Viper/Shah's Mate .45 swap: 30/50 -> 25/40 (UMP45 25), with the drums' -15%
