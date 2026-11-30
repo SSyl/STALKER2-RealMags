@@ -108,8 +108,11 @@ python -m zonepak --project <path to RealMags> build
 
 Run the ZonePak commands from the ZonePak folder. `build` writes `build/RealMags/` and `build/RealMags-<version>.zip`.
 
-`check` prints three warnings, and all three are expected. Two say the Cost of Hope entries aren't checked, because
-the Lesser Zone Kit has no Cost of Hope data. The third says the Gambit's preinstalled upgrade list is inherited.
+`check` reports four warnings, and all four are expected. Two say the Cost of Hope entries aren't checked, because
+the Zone Kit has no Cost of Hope data. The other two say the Gambit's preinstalled upgrade list and the Beast's
+large magazine are inherited. The Beast's magazine gets its own patch because a patch on the RPM-74's large
+magazine, which it inherits, didn't reach it in game. It keeps the vanilla 350, since the PKM was never made in
+5.45.
 
 ## Re-checking after a game update
 

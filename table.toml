@@ -19,6 +19,7 @@ GunPKP_MagDefault = 100         # PKM (150)
 GunPKP_MagIncreased = 200       # (250)
 GunPKP_MagLarge = 250           # (350)
 GunTank_MagLarge = 250          # PKM "Glutton" (500)
+GunPKP_Korshunov_MagLarge = 350 # PKM "Beast" 5.45, a caliber the PKM never had, so vanilla (350). It inherits GunPKP_MagLarge, and that patch didn't reach it in game (2026-11-16).
 
 # Weapon SID = capacity change in percent, applied by a hidden preinstalled upgrade.
 # Each needs a unique upgrade ID above vanilla's highest (568 in game 2.1). `index` is the first free
